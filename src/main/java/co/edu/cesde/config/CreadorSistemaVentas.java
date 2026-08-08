@@ -1,13 +1,13 @@
 package co.edu.cesde.config;
 
-import co.edu.cesde.app.SistemaVentas;
-import co.edu.cesde.services.IClientesService;
-import co.edu.cesde.services.IProductosService;
-import co.edu.cesde.services.IVentasService;
-import co.edu.cesde.services.impl.AlmacenVentas;
-import co.edu.cesde.services.impl.ClientesServiceImpl;
-import co.edu.cesde.services.impl.ProductosServiceImpl;
-import co.edu.cesde.services.impl.VentasServiceImpl;
+import co.edu.cesde.app.services.SistemaVentas;
+import co.edu.cesde.app.services.IClientesService;
+import co.edu.cesde.app.services.IProductosService;
+import co.edu.cesde.app.services.IVentasService;
+import co.edu.cesde.app.services.impl.AlmacenVentas;
+import co.edu.cesde.app.services.impl.ClientesServiceImpl;
+import co.edu.cesde.app.services.impl.ProductosServiceImpl;
+import co.edu.cesde.app.services.impl.VentasServiceImpl;
 import co.edu.cesde.utils.LectorEntrada;
 
 public final class CreadorSistemaVentas {
