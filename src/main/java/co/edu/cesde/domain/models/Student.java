@@ -1,9 +1,31 @@
 package co.edu.cesde.domain.models;
 
+
+
 public class Student {
+
     private Long id;
     private String name;
     private String email;
+
+    private String lastName;
+    private String birthday;
+
+    public String getBirthday() {
+        return birthday;
+    }
+
+    public void setBirthday(String birthday) {
+        this.birthday = birthday;
+    }
+
+    public String getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
 
     // Constructor vacío (necesario para muchos frameworks)
     public Student() {

@@ -1,0 +1,16 @@
+string
+datasource:
+  url: jbdc:mysql://localhost:3306/back_02
+  ?serverTimezone=UTC&usesSSL=false&allowPublicKeyRetrieve=True
+  username: isabela
+  password: 1037500441
+
+
+jpa:
+  hibernate:
+    dol-auto: update
+  open-in-view: false
+
+  properties:
+    hibernate:
+      format_sql: true

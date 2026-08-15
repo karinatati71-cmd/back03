@@ -3,9 +3,8 @@ package co.edu.cesde.app.services;
 import co.edu.cesde.config.Cliente;
 import co.edu.cesde.config.Producto;
 import co.edu.cesde.domain.Exceptions.Venta;
-import co.edu.cesde.app.services.IClientesService;
-import co.edu.cesde.app.services.IProductosService;
-import co.edu.cesde.app.services.IVentasService;
+
+import co.edu.cesde.domain.repository.IClientesService;
 import co.edu.cesde.utils.LectorEntrada;
 import co.edu.cesde.utils.MenuConsola;
 
@@ -28,11 +27,11 @@ import static co.edu.cesde.utils.SistemaVentasConstantes.VENTA;
 public class SistemaVentas {
 
     private final IClientesService clientes;
-    private final IProductosService productos;
+    private final iProductosService productos;
     private final IVentasService ventas;
     private final LectorEntrada lectorEntrada;
 
-    public SistemaVentas(IClientesService clientes, IProductosService productos,
+    public SistemaVentas(IClientesService clientes, iProductosService productos,
                          IVentasService ventas, LectorEntrada lectorEntrada) {
         this.clientes = clientes;
         this.productos = productos;

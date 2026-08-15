@@ -1,41 +1,34 @@
 package co.edu.cesde.app.services.impl;
 
-import co.edu.cesde.domain.Exceptions.ProductoNoEncontradoException;
+import co.edu.cesde.app.services.iProductosService;
 import co.edu.cesde.config.Producto;
-import co.edu.cesde.app.services.IProductosService;
+
+import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.ArrayList;
 
-public record ProductosServiceImpl(AlmacenVentas almacenVentas) implements IProductosService {
+@Service
+public class ProductosServiceImpl implements iProductosService {
+    public ProductosServiceImpl(AlmacenVentas almacenVentas) {
+    }
 
     @Override
     public void registrarProducto(Producto producto) {
-        almacenVentas.getProductos().add(producto);
+        // implementación
     }
+
+
 
     @Override
     public List<Producto> listarProductos() {
-        return almacenVentas.getProductos();
-    }
-
-    @Override
-    public Producto getProducto(int idProduct) {
-        for (Producto producto : almacenVentas.getProductos()) {
-            if (producto.getIdProducto() == idProduct) {
-                return producto;
-            }
-        }
-        return null;
+        // implementación
+        return new ArrayList<>();
     }
 
     @Override
     public Producto getProducto(int idProducto) {
-        for (Producto producto : almacenVentas.getProductos()) {
-            if (producto.getIdProducto() == idProducto) {
-                return producto;
-            }
-        }
-        throw new ProductoNoEncontradoException(idProducto);
+        // implementación
+        return null;
     }
 }
-
