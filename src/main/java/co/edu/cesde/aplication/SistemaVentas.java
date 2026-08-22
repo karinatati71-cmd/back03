@@ -1,10 +1,8 @@
-package co.edu.cesde.app.services;
+package co.edu.cesde.aplication;
 
 import co.edu.cesde.config.Cliente;
 import co.edu.cesde.config.Producto;
-import co.edu.cesde.domain.Exceptions.Venta;
 
-import co.edu.cesde.domain.repository.IClientesService;
 import co.edu.cesde.utils.LectorEntrada;
 import co.edu.cesde.utils.MenuConsola;
 

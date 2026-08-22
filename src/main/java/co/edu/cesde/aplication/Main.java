@@ -1,6 +1,5 @@
-package co.edu.cesde.app.services;
+package co.edu.cesde.aplication;
 
-import co.edu.cesde.app.services.SistemaVentas;
 import co.edu.cesde.config.CreadorSistemaVentas;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication

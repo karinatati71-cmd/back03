@@ -1,5 +1,9 @@
 package co.edu.cesde.domain.models;
 
+import co.edu.cesde.domain.models.Course;
+import co.edu.cesde.domain.models.EnrollmentStatus;
+import co.edu.cesde.domain.models.Student;
+
 public class Enrollment {
     private Long id;
     private Student student;

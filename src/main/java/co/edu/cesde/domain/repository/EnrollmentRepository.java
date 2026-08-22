@@ -4,7 +4,7 @@ import co.edu.cesde.domain.models.Enrollment;
 import java.util.List;
 import java.util.Optional;
 
-public interface EnrollmentRepository {
+public interface EnrollmentRepository{
     Enrollment save(Enrollment enrollment);
     Optional<Enrollment> findById(Long id);
     List<Enrollment> findAll();
